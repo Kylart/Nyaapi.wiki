@@ -164,6 +164,8 @@ pantsu.upload({
 ```javascript
 pantsu.update(opts)
 ```
+The opts parameter accepts every parameter just as the docs says.
+
 
 #### Usage
 There are two ways of using this method.
