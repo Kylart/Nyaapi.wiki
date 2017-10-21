@@ -10,14 +10,14 @@ const {pantsu} = require('nyaapi')
 ```
 
 [Pantsu] methods:
-    > [search](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#search)
-    > [searchAll](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#searchAll)
-    > [infoRequest](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#infoRequest)
-    > [upload](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#upload)
-    > [update](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#update)
-    > [login](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#login)
-    > [checkUser](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#checkUser)
-    > [checkHeader](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#checkHeader)
+* [search](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#search)
+* [searchAll](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#searchAll)
+* [infoRequest](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#infoRequest)
+* [upload](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#upload)
+* [update](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#update)
+* [login](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#login)
+* [checkUser](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#checkUser)
+* [checkHeader](https://github.com/Kylart/Nyaapi/wiki/Nyaa.pantsu.cat/#checkHeader)
 
 ### search
 #### prototype
