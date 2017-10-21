@@ -26,6 +26,7 @@ const {pantsu} = require('nyaapi')
 ```javascript
 pantsu.search(term, n = null, opts = {})
 ```
+The `opts` parameter accepts every parameter just as the docs says.
 
 #### Usage
 There are two ways of using this method.
@@ -58,6 +59,7 @@ If no `n` parameter is given, _nyaapi_ will call the `searchAll` method with the
 ```javascript
 pantsu.searchAll(term, opts = {})
 ```
+The `opts` parameter accepts every parameter just as the docs says.
 
 #### Usage
 There are two ways of using this method.
@@ -142,6 +144,7 @@ pantsu.login({
 ```javascript
 pantsu.upload(opts)
 ```
+The `opts` parameter accepts every parameter just as the docs says.
 
 #### Usage
 There are two ways of using this method.
