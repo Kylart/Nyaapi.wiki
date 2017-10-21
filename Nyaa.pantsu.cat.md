@@ -168,7 +168,7 @@ There are two ways of using this method.
 pantsu.update({
   token: 'my_token',
   username: 'my_super_username',
-  id: '<Torrent's ID>',
+  id: '<Torrent ID>',
   name: 'A new name',
   ...otherOptions...
 })
