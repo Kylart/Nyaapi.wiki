@@ -3,6 +3,8 @@ Please check out the official [nyaa.pantsu.cat's api documentation](https://nyaa
 
 All the results given by _nyaapi_ are as described in the corresponding method on the nyaa pantsu's api.
 
+If you find any encounter problem, do no hesitate to post an issue in the [issue section](https://github.com/Kylart/Nyaapi/issues).
+
 ## Available methods
 #### Import
 ```javascript
