@@ -16,7 +16,9 @@ nyaa.si does not offer an api except for the upload though it is not documented 
 ```
 Please check [here](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si) for the documentation of each method.
 
-### nyaa.pantsu.cat
+***
+
+## nyaa.pantsu.cat
 nyaa pantsu does offer a fully documented API and as so, _nyaapi_ can offer more detailed methods which are almost fully based on [their api](https://nyaa.pantsu.cat/apidoc). Here are the methods offered by _nyaapi_ concerning nyaa.pantsu.cat.
 
 ```
