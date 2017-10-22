@@ -19,7 +19,7 @@ si.search(term, n = null, opts = {})
 `opts` may contain one of those: 
 ```
 opts = {
-  filter: 2,  # Represents the filter yo want to apply to your research.
+  filter: 2,  # Represents the filter you want to apply to your research.
   category: '1_1'  # Represents the category you are looking for in your research.
 }
 ```
