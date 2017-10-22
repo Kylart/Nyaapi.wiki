@@ -16,13 +16,20 @@ const {si} = require('nyaapi')
 si.search(term, n = null, opts = {})
 ```
 
+`opts` may contain one of those: 
+```
+opts = {
+  filter: 2,  # Represents the filter yo want to apply to your research.
+  category: '1_1'  # Represents the category you are looking for in your research.
+}
+```
+
 #### Usage
 There are two ways of using this method.
 - 3 arguments
 ```javascript
 si.search('HorribleSubs', 20, {
-  order: true,
-  sort: '4'
+  filter: 2,
 })
   .then((data) => console.log(data))
   .catch((err) => console.log(err))
@@ -33,8 +40,7 @@ si.search('HorribleSubs', 20, {
 si.search({
   term: 'HorribleSubs',
   n: 20,
-  order: true,
-  sort: '4'
+  filter: 2,
 })
   .then((data) => console.log(data))
   .catch((err) => console.log(err))
