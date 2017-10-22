@@ -251,10 +251,10 @@ opts = {
     password: 'my_super_secret_password'
   },
   torrent: '<absolute path to the torrent file to upload>',
-  name: 'Hello.mkv.torrent',  # The name of the file you are uploading
   category: '1_1',  # The category of the file you are uploading
 
   // The following are optionals!
+  name: 'Hello.mkv.torrent',  # The name of the file you are uploading
   information: 'my_website.com',
   description: 'This is the best torrent ever. Download it!',
   anonymous: true,  # boolean
