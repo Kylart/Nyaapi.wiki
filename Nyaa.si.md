@@ -1,3 +1,5 @@
+If you find any encounter problem, do no hesitate to post an issue in the issue section.
+
 ## Available methods
 #### Import
 ```javascript
