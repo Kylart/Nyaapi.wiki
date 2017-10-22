@@ -9,6 +9,11 @@ const {si} = require('nyaapi')
 [si] methods:
 * [search](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si/#search)
 * [searchAll](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si/#searchAll)
+* [searchByPage](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si/#searchByPage)
+* [searchByUser](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si/#searchByUser)
+* [searchAllByUser](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si/#searchAllByUser)
+* [searchByUserAndByPage](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si/#searchByUserAndByPage)
+* [upload](https://github.com/Kylart/Nyaapi/wiki/Nyaa.si/#upload)
 
 ### search
 #### prototype
@@ -226,6 +231,53 @@ si.searchByUserAndByPage({
   p: 3,  # Page number
   n: 45,
   filter: 2,
+})
+  .then((data) => console.log(data))
+  .catch((err) => console.log(err))
+```
+
+### search
+#### prototype
+```javascript
+si.upload(opts)
+```
+
+`opts` may contain one of those: 
+```
+opts = {
+  // All the following are required!
+  credentials: {
+    username: 'my_super_username',
+    password: 'my_super_secret_password'
+  },
+  torrent: '<absolute path to the torrent file to upload>',
+  name: 'Hello.mkv.torrent',  # The name of the file you are uploading
+  category: '1_1',  # The category of the file you are uploading
+
+  // The following are optionals!
+  information: 'my_website.com',
+  description: 'This is the best torrent ever. Download it!',
+  anonymous: true,  # boolean
+  hidden: false,  # boolean
+  complete: true,  # boolean
+  remake: false,  # boolean
+  trusted: true  # boolean
+}
+```
+
+#### Usage
+```javascript
+si.upload({
+  credentials: {
+    username: 'my_super_username',
+    password: 'my_super_secret_password'
+  },
+  torrent: '/path/to/my/torrent/file.torrent',
+  name: 'Hello.mkv.torrent',
+  category: '1_2',
+  description: 'A movie saying "Hello" to everyone',
+  information: 'my_website.com',
+  complete: true
 })
   .then((data) => console.log(data))
   .catch((err) => console.log(err))
