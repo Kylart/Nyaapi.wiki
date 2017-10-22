@@ -236,7 +236,7 @@ si.searchByUserAndByPage({
   .catch((err) => console.log(err))
 ```
 
-### search
+### upload
 #### prototype
 ```javascript
 si.upload(opts)
